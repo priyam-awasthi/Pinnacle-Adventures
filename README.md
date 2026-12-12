@@ -26,7 +26,7 @@ Music: [Adventure](https://www.youtube.com/watch?v=7_cwKd81z7Q&list=PLktdtTNubKS
 
 You can play the game here: [Play Pinnacle Adventures on itch.io](https://ultramegaitch.itch.io/pinnacle-adventures)
 
-To ensure the best experience, we recommend playing the game in Google Chrome and disabling any content blockers
+To ensure the best experience, we recommend playing the game in Google Chrome and disabling any content blockers.
 
 **Collaborators:**
 - Priyam Awasthi: Lead Programmer / Game Director
